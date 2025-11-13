@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Branding Strategy for Female Cosmetics</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+        width: 100%;
+        height: auto;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+
+        .indented-translation {
+            margin-left: 50px;
+            padding-left: 10px; 
+            border-left: 2px solid #ff98b5; 
+        }
+		
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li>behance</li>
+			<li><a href="https://x.com/anzanul" target="_blank">twitter</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/butik.png" class="full-width-image" alt="Kolase photo">
+	
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Reason that keep me alive - ᝰ.ᐟ
+       
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>🛍️ Little Work Story</h2>
+						<p>After lectures end, I switch from student mode to boutique mode — surrounded by soft fabrics, pastel tones, and warm smiles. Working here isn’t just about fashion; it’s about learning to connect, to organize, and to express myself through creativity. Every day brings something new to learn — from arranging pretty displays to making customers feel welcome. ✨
+
+                        <p class="indented-translation">Setelah kuliah selesai, aku berganti peran dari mahasiswi jadi pegawai butik — dikelilingi kain lembut, warna pastel, dan senyum ramah. Bekerja di sini bukan cuma soal fashion; tapi tentang belajar berkomunikasi, mengatur, dan mengekspresikan diri lewat kreativitas. Setiap hari selalu ada hal baru yang kupelajari — mulai dari menata display yang cantik sampai bikin pembeli merasa nyaman.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>💕 Learning & Blooming</h2>
+						<p>Through this job, I’ve discovered so much about responsibility, teamwork, and patience. I learned how small details matter — like how a smile can change someone’s day. Working here taught me that growth doesn’t always happen in lectures; sometimes it blooms between folded clothes and gentle greetings. 🌸
+
+						<p class="indented-translation">Dari pekerjaan ini, aku belajar banyak tentang tanggung jawab, kerja sama, dan kesabaran. Aku sadar kalau hal kecil itu penting — kayak senyum yang bisa bikin hari seseorang jadi lebih baik. Bekerja di sini ngajarin aku bahwa proses tumbuh nggak selalu terjadi di ruang kelas; kadang justru muncul di antara tumpukan baju dan sapaan hangat.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>☀️ Grateful Everyday</h2>
+						<p>This boutique is more than just a workplace — it’s a chapter that colors my college life. Every shift reminds me that I’m capable of more than I think.
+Thankful for every lesson, every team laugh, and every customer’s smile that makes the tiredness worth it. 💖
+
+						<p class="indented-translation">Butik ini bukan sekadar tempat kerja — tapi bab kehidupan yang bikin hari-hariku di kampus makin berwarna. Setiap kali bekerja, aku diingatkan kalau aku bisa lebih dari yang kukira.
+Bersyukur banget buat setiap pelajaran, setiap tawa tim, dan setiap senyum pelanggan yang bikin semua lelah terasa pantas.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>🌷 Sisters in Style</h2>
+						<p>One of the sweetest parts about working here is the people.
+The kakak-kakak I work with are more than teammates — they’re like sisters. Even when small misunderstandings happen, everyone still chooses kindness and laughter over tension. We all just want to be happy together, making every shift feel lighter. 💕<br><br>
+
+Sometimes I feel like the little sister here — the toddler of the group 😆. As the eldest child at home, it’s such a rare and heartwarming feeling to suddenly have so many “kakak-kakak” around who guide, tease, and care for me like family. It makes this place feel like a second home. 🩷
+
+                        <p class="indented-translation">Salah satu hal paling manis dari kerja di sini adalah orang-orangnya.
+Kakak-kakak yang kerja bareng aku bukan cuma rekan kerja, tapi juga kayak saudari. Walau kadang ada salah paham kecil, semuanya tetap milih buat ketawa dan saling baikin suasana. Kami cuma pengen bahagia bareng, bikin tiap shift terasa ringan.<br><br>
+
+Kadang aku ngerasa kayak si bungsu di sini — toddler-nya butik. Sebagai anak pertama di rumah, rasanya jarang banget bisa ngerasain punya banyak “kakak” yang ngajarin, ngegodain, dan perhatian kayak keluarga sendiri. Rasanya hangat banget, kayak punya rumah kedua.</p>
+						
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>I always pray for your happiness.<br> Thank you for coming into my life.</h2>
+
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+
+        <section class="project" style="padding-top: 20px; padding-bottom: 50px;">
+            <div class="container" style="text-align: center;">
+                <a href="../index.html" class="button">← Back to Portfolio</a>
+            </div>
+        </section>
+	
+	<footer id="contact">
+		<h2>Thank you for reading<br>
+            want more?<br>
+    
+            <a href="mailto:nisaa.ceria@gmail.com" class="button" style="margin-top: 10px;">Email Me</a>
+        </h2>
+		</footer>
+	</body>
+	</html>

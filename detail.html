@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Branding Strategy for Female Cosmetics</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+        width: 100%;
+        height: auto;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+
+        .indented-translation {
+            margin-left: 50px;
+            padding-left: 10px; 
+            border-left: 2px solid #ff98b5;
+        }
+		
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li>behance</li>
+			<li><a href="https://x.com/anzanul" target="_blank">twitter</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/me and my love.png" class="full-width-image" alt="Kolase photo">
+	
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Reason that keep me alive - ᝰ.ᐟ
+       
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>🌷 About Me</h2>
+						<p>Living as Nisaa means living with little joys in every corner. I find happiness in the tiniest things — warm smiles, random talks, quiet sunsets, and unexpected blessings. My life is a journey of learning, growing, and shining a bit brighter each day ✨
+
+                        <p class="indented-translation">Hidup sebagai Nisaa itu penuh warna dan tawa kecil yang hangat. Aku percaya setiap hari selalu punya alasan baru untuk bahagia — entah dari hal kecil, orang baik, atau kesempatan baru yang tiba-tiba datang. Hidupku adalah perjalanan untuk tumbuh dan bersinar lebih terang setiap harinya.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>🏡 My Family</h2>
+						<p>They are my home — my safe space, my biggest comfort. From them I learn patience, kindness, and unconditional love. No matter where I go, their warmth always finds me 🤍
+
+						<p class="indented-translation">Mereka adalah rumahku — tempat segala lelah berubah jadi tawa. Dari mereka aku belajar arti sabar, kasih tanpa syarat, dan cinta yang nggak perlu banyak kata. Aku bersyukur punya mereka, pelukan paling hangat di hidupku.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>🌼 My Besties</h2>
+						<p>They’re the sunshine of my days! Loud laughs, endless stories, and random adventures — every moment with them feels like a favorite song I’ll never skip. They remind me that joy is best when shared 💫
+
+						<p class="indented-translation">Mereka kayak versi paling cerah dari hidupku — rame, lucu, spontan, dan penuh kejutan kecil. Dari obrolan tengah malam sampai tawa tanpa alasan, mereka bikin hari-hariku selalu seru dan bermakna.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>☀️ My Person</h2>
+						<p>He’s not just someone I love — he’s my teammate in this little adventure called life. We grow together, support each other, and celebrate every step we take. It’s not about romance, it’s about warmth, trust, and having fun being young together 🌻
+
+                        <p class="indented-translation">Dia bukan cuma seseorang yang kusayang, tapi teman berpetualang yang tumbuh bersamaku. Kami saling dukung, belajar, dan bareng-bareng ngerayain setiap langkah kecil di hidup ini. Nggak perlu banyak kata, cukup hangat, nyata, dan penuh cerita muda yang indah.</p>
+						
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>I always pray for your happiness.<br> Thank you for coming into my life.</h2>
+
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+
+        <section class="project" style="padding-top: 20px; padding-bottom: 50px;">
+            <div class="container" style="text-align: center;">
+                <a href="../index.html" class="button">← Back to Portfolio</a>
+            </div>
+        </section>
+	
+	<footer id="contact">
+		<h2>Thank you for reading<br>
+            want more?<br>
+    
+            <a href="mailto:nisaa.ceria@gmail.com" class="button" style="margin-top: 10px;">Email Me</a>
+        </h2>
+		</footer>
+	</body>
+	</html>

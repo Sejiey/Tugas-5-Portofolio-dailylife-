@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Branding Strategy for Female Cosmetics</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+        width: 100%;
+        height: auto;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+
+        .indented-translation {
+            margin-left: 50px; 
+            padding-left: 10px; 
+            border-left: 2px solid #ff98b5; 
+        }
+		
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li>behance</li>
+			<li><a href="https://x.com/anzanul" target="_blank">twitter</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/student.png" class="full-width-image" alt="Kolase photo">
+	
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Reason that keep me alive - ᝰ.ᐟ
+       
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>🎓 About me as a student</h2>
+						<p>Being a student in this world of codes and deadlines is such an adventure. Between taylor swift playlist, keyboard, and sleepless nights, I’ve learned how to balance chaos with creativity. Every assignment feels like a puzzle — tiring, yes, but also oddly exciting. Because each line of code I write is a little step closer to the dream version of me. 💻✨
+
+                        <p class="indented-translation">Jadi mahasiswa di dunia penuh kode dan deadline tuh rasanya kayak petualangan. Antara daftar putar lagu lagu taylor swift, papan ketik, dan malam tanpa tidur, aku belajar menyeimbangkan kekacauan dengan kreativitas. Setiap tugas rasanya kayak teka-teki — capek sih, tapi juga bikin semangat. Karena setiap baris kode yang kutulis adalah langkah kecil menuju versi diriku yang aku impikan.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>🤝 My Classmates, My Sigma</h2>
+						<p>Then there’s SIF-A, my dearest Sigma — a class that feels more like family. We laugh, stress, cry, and win together. It’s rare to find people this smart, supportive, and genuinely kind. No competition, no judgment — just a team that uplifts one another. From coding marathons to canteen laughs, from class events to late-night talks — every moment with them is golden. 💛
+
+						<p class="indented-translation">Lalu ada SIF-A, Sigmaku tercinta — kelas yang lebih terasa seperti keluarga. Kami ketawa, stres, nangis, dan bahagia bareng-bareng. Jarang banget nemuin orang-orang sepintar, sepeduli, dan setulus ini. Nggak ada saingan, nggak ada yang saling jatuhin — cuma tim yang saling angkat dan dukung. Dari maraton coding sampai ketawa di kantin, dari acara kelas sampai obrolan tengah malam — tiap momennya berharga banget.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>I always pray for your happiness.<br> Thank you for coming into my life.</h2>
+
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+
+        <section class="project" style="padding-top: 20px; padding-bottom: 50px;">
+            <div class="container" style="text-align: center;">
+                <a href="../index.html" class="button">← Back to Portfolio</a>
+            </div>
+        </section>
+	
+	<footer id="contact">
+		<h2>Thank you for reading<br>
+            want more?<br>
+    
+            <a href="mailto:nisaa.ceria@gmail.com" class="button" style="margin-top: 10px;">Email Me</a>
+        </h2>
+		</footer>
+	</body>
+	</html>
